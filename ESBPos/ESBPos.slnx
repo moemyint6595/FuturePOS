@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Entity/Entity.csproj" />
+  <Project Path="ESBPos/ESBPos.Shared/ESBPos.Shared.csproj" />
+  <Project Path="ESBPos/ESBPos.Web.Client/ESBPos.Web.Client.csproj" />
+  <Project Path="ESBPos/ESBPos.Web/ESBPos.Web.csproj" />
+  <Project Path="ESBPos/ESBPos/ESBPos.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
